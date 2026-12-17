@@ -65,7 +65,7 @@
     <div class="stage" id="stage"><div class="book" id="book"></div></div>
     <div class="controls">
       <button class="navbtn" id="prevBtn" aria-label="Página anterior">&#10094;</button>
-      <div class="counter" id="counter">Página 1 de 13</div>
+      <div class="counter" id="counter">Página 1 de 12</div>
       <button class="navbtn" id="nextBtn" aria-label="Página siguiente">&#10095;</button>
     </div>
     <div class="hint" id="hint">Pellizca la página con dos dedos para acercar. Suelta y regresa.<br>Doble toque para dejarla en grande.</div>
@@ -79,8 +79,8 @@
 
 <script>
 (function(){
-  const pageImages = ["page-0","page-1","page-2","page-3","page-4","page-5","page-6","page-7","page-8","page-9","page-10","page-11","page-12"].map(n=>"./images/"+n+".jpg?v=4");
-  const backImages = ["back-0","back-1","back-2","back-3","back-4","back-5","back-6","back-7","back-0","back-1","back-2","back-3","back-8"].map(n=>"./images/"+n+".jpg?v=4");
+  const pageImages = ["page-0","page-1","page-2","page-3","page-4","page-5","page-6","page-7","page-8","page-9","page-10","page-11"].map(n=>"./images/"+n+".jpg?v=5");
+  const backImages = ["back-0","back-1","back-2","back-3","back-4","back-5","back-6","back-7","back-0","back-1","back-2","back-8"].map(n=>"./images/"+n+".jpg?v=5");
   const total = pageImages.length;
   const $ = id => document.getElementById(id);
   const stage=$('stage'), book=$('book'), counter=$('counter'), prevBtn=$('prevBtn'), nextBtn=$('nextBtn');
